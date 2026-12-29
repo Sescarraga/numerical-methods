@@ -28,14 +28,15 @@ Each laboratory combines mathematical theory with
 computational implementation and graphical analysis.
 
 ---
-
 ## 🪄 Laboratory Collection
 
-| Lab | Topic | Main Concepts |
-|:---:|:---|:---|
-| 01 | One-Step Methods | Euler, Runge-Kutta, Taylor methods and stability |
-| 02 | Collocation Method | Chebyshev polynomials, boundary value problems and conditioning |
-| 03 | Wave Equation | Implicit finite differences, sparse matrices and stability analysis |
+Explore the notebooks and run them directly in Google Colab.
+
+| Lab | Topic | Main Concepts | Run |
+|:---:|:---|:---|:---:|
+| 01 | One-Step Methods | Euler, Runge-Kutta, Taylor and stability | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sescarraga/numerical-methods/blob/main/Metodos%20de%20un%20Paso.ipynb) |
+| 02 | Collocation Method | Chebyshev polynomials, convergence and conditioning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sescarraga/numerical-methods/blob/main/Metodo%20de%20Colocacion.ipynb) |
+| 03 | Wave Equation | Implicit finite differences and stability analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sescarraga/numerical-methods/blob/main/Ecuacio%CC%81n%20de%20Onda%20Me%CC%81todo%20Impli%CC%81cito.ipynb) |
 
 ---
 
